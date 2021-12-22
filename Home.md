@@ -1,1 +1,1 @@
-Welcome to the TemplateProjetoFInal wiki!
+Welcome to the TemplateProjetoFinal wiki!
